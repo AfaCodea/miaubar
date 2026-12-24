@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kebijakan privasi MIAU Bar</title>
+<meta name="description" content="Data apa yang dipakai MIAU Bar, di mana disimpan, dan layanan mana yang dihubungi.">
+<meta name="theme-color" content="#62cf6b">
+<link rel="icon" type="image/png" href="./gambar/ikon.png">
+  <link rel="stylesheet" crossorigin href="./assets/gaya-Orrm8u8I.css">
+</head>
+<body class="halaman">
+<header class="atas">
+  <a class="merek" href="index.html"><img src="./gambar/ikon.png" alt="" width="36" height="36"><span>MIAU</span></a>
+  <nav aria-label="Menu utama"><a href="index.html">Kembali ke beranda</a></nav>
+</header>
+
+<!-- Isinya sama dengan assets/privacy-policy-id.txt di aplikasi. Ubah keduanya bersama-sama. -->
+<main class="dokumen">
+  <h1>Kebijakan privasi MIAU Bar 1.0</h1>
+  <p>Penerbit: MIAU. Berlaku untuk MIAU Bar versi Windows.</p>
+
+  <h2>Data di perangkat</h2>
+  <p>MIAU Bar menyimpan pengaturan, tugas dan agenda, catatan keuangan, riwayat minum, serta pilihan dan cache jadwal salat di %LOCALAPPDATA%\MiauBar. Rak dapat menyimpan referensi berkas. Jika riwayat clipboard aktif, teks salinan terbaru disimpan sementara di memori selama aplikasi berjalan. Riwayat dapat dibersihkan atau dimatikan di pengaturan Rak dan clipboard.</p>
+
+  <h2>Akses Windows</h2>
+  <p>MIAU Bar membaca informasi sesi media Windows untuk menampilkan judul, artis, sampul, dan kontrol pemutaran. Indikator sistem memakai informasi seperti baterai, volume, kecerahan, dan koneksi. Akses notifikasi aplikasi lain bergantung pada izin Windows. Pratinjau pesan dapat disembunyikan di pengaturan. Jika Anda memakai dikte, pengenalan suara dan akses mikrofon mengikuti pengaturan Windows. Windows dapat memakai layanan pengenalan suara online.</p>
+  <p>Kartu headset membaca nama dan baterai headset Bluetooth yang tersambung dari Windows. Untuk AirPods dan Beats, MIAU Bar mendengarkan sinyal Bluetooth di sekitar selama beberapa detik untuk mengetahui baterai kiri, kanan, dan wadahnya. Sinyal perangkat lain diabaikan. Data ini hanya ada di memori dan tidak dikirim ke mana pun.</p>
+  <p>Ikon aplikasi lain di navbar dibaca dari taskbar Windows lewat fitur aksesibilitas Windows, hanya saat ikonnya dibuka. Nama dan gambar ikon hanya disimpan di memori.</p>
+  <p>Cermin di Nook memakai kamera hanya selama fitur dibuka dan jika akses kamera diizinkan Windows. Gambar tampil sebagai pratinjau lokal. MIAU Bar tidak merekam, menyimpan, atau mengirim gambar kamera.</p>
+
+  <h2>Fitur yang memakai internet</h2>
+  <ul>
+    <li><strong>Lirik:</strong> pencarian di LRCLIB (lrclib.net) menggunakan judul, artis, dan durasi lagu jika tersedia.</li>
+    <li><strong>Jadwal salat otomatis:</strong> myQuran (api.myquran.com) menerima kode kabupaten/kota yang dipilih dan periode jadwal. Pada mode manual, jadwal diisi di perangkat.</li>
+    <li><strong>Cuaca:</strong> nama kabupaten/kota yang dipilih dikirim ke server MIAU, beberapa kali sehari. Server itu mengambil prakiraan dari MET Norway (api.met.no) dengan letak kotanya saja, jadi MET Norway tidak menerima alamat internet atau data Anda.</li>
+    <li><strong>Link kalender:</strong> jika Anda menempelkan link kalender, MIAU Bar mengambil acaranya langsung dari layanan kalender tersebut setiap 30 menit. Link disimpan terenkripsi di folder data aplikasi, acaranya sebagai cache di folder yang sama. Keduanya dapat dihapus dengan tombol Putuskan.</li>
+    <li><strong>Tanya MIAU:</strong> login dan jawaban AI dijalankan oleh Antigravity CLI, alat resmi Google yang terpasang di komputer Anda. MIAU Bar tidak menerima atau menyimpan sandi, kunci, maupun token akun; yang disimpan hanya daftar nama model. Pertanyaan, teks yang Anda pilih untuk diringkas, dan transkrip rapat yang Anda minta diringkas dikirim ke Google sesuai ketentuan Antigravity, dan alat tersebut dapat menyimpan riwayatnya di folder .gemini. Tombol Putuskan menghapus sambungan di MIAU Bar; untuk keluar dari akun, jalankan "agy logout". Tombol Buka di Claude membuka pertanyaan yang Anda ketik di aplikasi atau situs Claude, sesuai ketentuan Anthropic.</li>
+    <li><strong>Cari cepat:</strong> aplikasi, jendela, dan fitur dicari di komputer Anda sendiri. Teks pencarian baru dikirim ke Google bila Anda memilih "Cari di web" atau "Tanya MIAU".</li>
+    <li><strong>Pratinjau jendela di Dock:</strong> gambar kecil jendela hanya dibuat saat pratinjau dibuka, disimpan di memori, dan dihapus saat pratinjau ditutup. Gambar itu tidak disimpan ke berkas dan tidak dikirim ke mana pun.</li>
+    <li><strong>Teks rapat:</strong> hanya berjalan setelah dimulai, atau otomatis jika pilihan itu dinyalakan. Selama berjalan, MIAU Bar mendengar suara laptop dan mikrofon; keduanya dapat dimatikan sendiri-sendiri. Mikrofon tetap didengar walaupun Anda membisukan diri di Zoom atau Google Meet. Suara diubah menjadi teks di komputer ini oleh mesin sherpa-onnx, tidak disimpan, dan tidak dikirim ke mana pun. Teksnya dikirim ke Google Translate. Mesin ucapan diunduh sekali dari pythonhosted.org dan huggingface.co saat Anda menekan Unduh, lalu disimpan di folder data aplikasi. Beri tahu peserta rapat bila ucapan mereka Anda catat. Transkrip disimpan di memori dan baru menjadi berkas jika Anda menekan Simpan transkrip.</li>
+    <li><strong>MIAU Bar Pro:</strong> saat Anda memasukkan atau melepas kode lisensi, kode itu dan sidik acak komputer (SHA-256 dari nomor pemasangan Windows, yang tidak bisa dibalik menjadi nama atau nomor aslinya) dikirim ke server lisensi MIAU. Server mencatat komputer mana yang memakai kode itu dan kapan. Sekitar sebulan sekali MIAU Bar memeriksa ulang kode tersebut dengan data yang sama. Tanpa kode Pro, tidak ada data lisensi yang dikirim.</li>
+    <li><strong>Transfer ponsel:</strong> saat sesi berbagi diaktifkan, perangkat di jaringan lokal yang memiliki tautan atau kode QR sesi dapat mengakses halaman transfer. Koneksi lokal memakai HTTP. Gunakan jaringan tepercaya, bagikan kode QR hanya kepada penerima, lalu akhiri sesi setelah selesai.</li>
+  </ul>
+
+  <h2>Pilihan dan penghapusan</h2>
+  <p>Pengaturan aplikasi dan izin Windows mengendalikan akses fitur. Persetujuan di installer tidak memberikan izin Windows. Uninstall menghapus aplikasi, sementara data lokal disisakan agar dapat digunakan lagi. Untuk menghapus pengaturan dan cache secara manual, tutup MIAU Bar lalu hapus folder %LOCALAPPDATA%\MiauBar. Jika Anda memilih lokasi simpan lain untuk berkas transfer, kelola berkas tersebut di lokasinya.</p>
+</main>
+
+<footer>
+  <p>© 2026 MIAU · <a href="index.html">Beranda</a></p>
+</footer>
+</body>
+</html>
