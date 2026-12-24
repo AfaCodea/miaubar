@@ -7,6 +7,7 @@ gambar aplikasi, tata letak, dan kode yang dibuat MIAU.
 Anda boleh:
 - membuka dan membaca situs ini;
 - membagikan tautannya;
+- mengunduh dan memakai MIAU Bar dari tombol unduh di situs ini;
 - mengutip sebagian kecil dengan menyebut sumbernya;
 - menyimpan dan membagikan gambar QRIS donasi tanpa mengubahnya.
 
@@ -25,7 +26,8 @@ Daftarnya ada di LISENSI-PIHAK-KETIGA.txt.
 ALL RIGHTS RESERVED
 © 2026 MIAU (AfaCodeaa)
 
-You may view this website and share links to it. Copying, modifying,
+You may view this website, share links to it, and download and use MIAU Bar
+from its download button. Copying, modifying,
 republishing, or selling its content, in whole or in part, requires written
 permission from MIAU. This is not an open source license. Rights granted by law
 or by the hosting service's terms are unaffected. Third-party libraries and
